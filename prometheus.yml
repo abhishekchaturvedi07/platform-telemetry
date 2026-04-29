@@ -1,0 +1,8 @@
+global:
+  scrape_interval: 5s # How often to pull metrics
+
+scrape_configs:
+  # This job tells Prometheus to pull data from our Python AI microservice
+  - job_name: "ai-engine"
+    static_configs:
+      - targets: ["ai-engine:8000"]
